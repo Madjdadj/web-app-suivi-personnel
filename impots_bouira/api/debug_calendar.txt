@@ -1,0 +1,8 @@
+Array
+(
+    [title] => kugyjhl.h
+    [description] => khg
+    [start_date] => 2025-05-27T23:50
+    [end_date] => 
+    [csrf_token] => 998e46a24ed7ef941b7dacfdaa507979a667bc723193d5fc43f68859e04c43f3
+)
